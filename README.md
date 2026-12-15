@@ -38,7 +38,7 @@
 
 ## 4. Setup & Run Instructions
 ### Option A: Live Web Demo
-* **Live Prototype Link:** `[Paste your Bolt.new / Lovable / Vercel live link here once deployed]`
+* **Live Prototype Link:** `(https://goldenhour-route-eme-uxns.bolt.host)`
 
 ### Option B: Run Locally
 1. Clone the repository:
