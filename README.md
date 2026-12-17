@@ -38,7 +38,7 @@
 
 ## 4. Setup & Run Instructions
 ### Option A: Live Web Demo
-* **Live Prototype Link:** `(https://goldenhour-route-eme-uxns.bolt.host)`
+* **Live Prototype Link:** `https://goldenhour-route-eme-uxns.bolt.host`
 
 ### Option B: Run Locally
 1. Clone the repository:
